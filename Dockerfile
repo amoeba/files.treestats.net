@@ -3,5 +3,5 @@
 FROM alpine:3.22
 RUN apk add --no-cache nginx
 COPY nginx.conf /etc/nginx/nginx.conf
-COPY index.html *.exe *.msi *.sha256 /srv/www/
+COPY index.html *.exe *.msi *.zip *.sha256 /srv/www/
 CMD ["nginx", "-g", "daemon off;"]
